@@ -88,14 +88,13 @@ embedding dimension and the temperature.
 Working, trained, and running as a hosted web app.
 
 **The task is library matching**: a new measurement arrives and the compound
-behind it is already somewhere in the library.
+behind it is somewhere in the library.
 
 ![Retrieval performance](docs/performance.png)
 
-The three panels answer three different questions, and they are not
-interchangeable. **Left** is recall per compound: every compound counts once,
+The three panels answer three different questions. **Left** is recall per compound: every compound counts once,
 however often it was profiled. **Middle** is recall per signature. **Right** 
-asks only that some top-k hit shares the query's mechanism, which is the number 
+asks that some top-k hit shares the query's mechanism, which is the number 
 to plan around if a same-MOA answer is useful to you.
 
 [Step 6](#6-train) below reproduces the model training result into `runs/genetomol`. 
